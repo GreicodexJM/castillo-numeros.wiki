@@ -1,1 +1,11 @@
-Welcome to the castillo-numeros wiki!
+# Estrella y el Castillo de los Números
+
+Juego de matemáticas para una Fire 7. El diseño que manda es el documento único. Lo demás es historial.
+
+- [[Plan]]
+- [[Documento-de-diseno]]
+- [[Cobertura]]
+
+Repositorio: https://github.com/GreicodexJM/castillo-numeros
+
+No hay datos de una niña real.
