@@ -2,3 +2,4 @@
 [[Plan]]
 [[Documento-de-diseno]]
 [[Cobertura]]
+[[Personajes]]
