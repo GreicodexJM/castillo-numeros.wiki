@@ -7,6 +7,7 @@ Juego de matemáticas para una Fire 7. El diseño que manda es el documento úni
 - [[Cobertura]]
 - [[Personajes]]
 - [[Direccion-artistica]]
+- [[Pantallas]]
 
 Repositorio: https://github.com/GreicodexJM/castillo-numeros
 
